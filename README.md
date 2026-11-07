@@ -6,6 +6,9 @@ Unraid-Vorlagen (Community Applications) für meine selbst gehosteten Apps.
 | App | Template | Project / Projekt |
 |---|---|---|
 | SelfMailer | [templates/selfmailer.xml](templates/selfmailer.xml) | [s3lfcod3r/selfmailer](https://github.com/s3lfcod3r/selfmailer) |
+| SelfDashboard | [templates/selfdashboard.xml](templates/selfdashboard.xml) | [s3lfcod3r/selfdashboard](https://github.com/s3lfcod3r/selfdashboard) |
+| SelfThreatMap | [templates/selfthreatmap.xml](templates/selfthreatmap.xml) | [s3lfcod3r/selfthreatmap](https://github.com/s3lfcod3r/selfthreatmap) |
+| Zoraxy CrowdSec Bouncer | [templates/zoraxy-crowdsec-bouncer.xml](templates/zoraxy-crowdsec-bouncer.xml) | [s3lfcod3r/zoraxy-crowdsec-bouncer](https://github.com/s3lfcod3r/zoraxy-crowdsec-bouncer) |
 
 **Support:** please open an issue in the app's own repository.
 Bitte Fragen und Fehler im Repository der jeweiligen App melden.

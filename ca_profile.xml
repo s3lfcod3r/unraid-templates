@@ -2,7 +2,10 @@
   <Profile>
 Unraid templates for self-hosted apps by s3lfcod3r.
 
-**SelfMailer** – self-hosted, multi-user e-mail client (IMAP/POP3/SMTP) with calendar, contacts, notes and tasks, plus an Android app.
+- **SelfMailer** – self-hosted, multi-user e-mail client (IMAP/POP3/SMTP) with calendar, contacts, notes and tasks, plus an Android app.
+- **SelfDashboard** – modular homelab dashboard with installable widget plugins.
+- **SelfThreatMap** – real-time attack map from your local CrowdSec database, with login and 2FA.
+- **Zoraxy CrowdSec Bouncer** – Zoraxy reverse proxy with a CrowdSec bouncer plugin.
 
 Each app lives in its own GitHub repository; questions and bug reports go to that repository's issues (linked in every template). This repository only contains the Unraid templates. The license of this repository (MIT) covers the templates only, not the apps or container images.
   </Profile>
