@@ -1,0 +1,13 @@
+<CommunityApplications>
+  <Profile>
+Unraid templates for self-hosted apps by s3lfcod3r.
+
+**SelfMailer** – self-hosted, multi-user e-mail client (IMAP/POP3/SMTP) with calendar, contacts, notes and tasks, plus an Android app.
+
+Each app lives in its own GitHub repository; questions and bug reports go to that repository's issues (linked in every template). This repository only contains the Unraid templates. The license of this repository (MIT) covers the templates only, not the apps or container images.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/s3lfcod3r/selfmailer/main/frontend/public/icon.png</Icon>
+  <WebPage>https://github.com/s3lfcod3r/unraid-templates</WebPage>
+  <DonateLink>https://ko-fi.com/s3lfcod3r</DonateLink>
+  <DonateText>Buy me a coffee on Ko-fi</DonateText>
+</CommunityApplications>
