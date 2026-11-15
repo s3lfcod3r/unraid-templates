@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Container version="2">
-  <Name>Zoraxy-CrowdSec-Bouncer</Name>
+  <Name>Zoraxy</Name>
   <Repository>ghcr.io/s3lfcod3r/zoraxy-crowdsec-bouncer:latest</Repository>
   <Registry>https://ghcr.io</Registry>
   <Network>bridge</Network>
