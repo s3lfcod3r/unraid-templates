@@ -149,7 +149,7 @@
     Target="CROWDSEC_LAPI_URL"
     Default="http://crowdsec:8080"
     Mode=""
-    Description="Adresse der CrowdSec Local API, z. B. http://192.168.1.7:8080 (CrowdSec mit eigener IP auf br0) oder http://crowdsec:8080 (gleiches Docker-Netz). Wird für IP-Unban und die Ban-Entfernung der dynamischen Whitelist genutzt — ein Docker-Socket ist nicht mehr nötig."
+    Description="Adresse der CrowdSec Local API, z. B. http://z. B. http://192.168.1.7:8080 (CrowdSeclt;CROWDSEC-IPz. B. http://192.168.1.7:8080 (CrowdSecgt;:8080 (CrowdSec mit eigener IP auf br0) oder http://crowdsec:8080 (gleiches Docker-Netz). Wird für IP-Unban und die Ban-Entfernung der dynamischen Whitelist genutzt — ein Docker-Socket ist nicht mehr nötig."
     Type="Variable"
     Display="always"
     Required="false"
