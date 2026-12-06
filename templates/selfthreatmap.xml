@@ -28,7 +28,8 @@
     - 10 Farbthemen, Sound-Alarm, CSV-Export&#xD;&#xA;
     - Vollständig responsive — Desktop und Mobile&#xD;&#xA;
     &#xD;&#xA;
-    Beim ersten Aufruf im Browser legst du Benutzer + Passwort an;&#xD;&#xA;
+    Beim ersten Aufruf im Browser legst du Benutzer + Passwort an —&#xD;&#xA;
+    dafür den Einrichtungs-Code aus dem Container-Log (Logs-Symbol) eingeben;&#xD;&#xA;
     2FA aktivierst du danach in den Einstellungen (QR-Code scannen).&#xD;&#xA;
     WICHTIG: Das /config-Volume mounten, sonst ist der Login nach&#xD;&#xA;
     einem Update weg.&#xD;&#xA;
@@ -43,7 +44,7 @@
   <TemplateURL>https://raw.githubusercontent.com/s3lfcod3r/unraid-templates/main/templates/selfthreatmap.xml</TemplateURL>
   <License>Proprietary - free for private self-hosting, see project LICENSE</License>
   <Icon>https://raw.githubusercontent.com/s3lfcod3r/selfthreatmap/main/unraid/icon.png</Icon>
-  <ExtraParams/>
+  <ExtraParams>--security-opt=no-new-privileges:true --cap-drop=ALL --cap-add=CHOWN --cap-add=DAC_OVERRIDE --cap-add=FOWNER --cap-add=SETUID --cap-add=SETGID</ExtraParams>
   <PostArgs/>
   <CPUset/>
   <DateInstalled/>
@@ -180,13 +181,13 @@
   <Config
     Name="Dynamische Whitelist aktivieren"
     Target="WHITELIST_ENABLED"
-    Default="true"
+    Default="false"
     Mode=""
-    Description="Verhindert Selbst-Ban bei wechselnder IP (typisch bei deutschen Heimanschlüssen). Eigene IP wird alle 15 Minuten in die Whitelist-Datei geschrieben (greift ab dem nächsten CrowdSec-Neustart); ein Ban auf die eigene IP wird bis dahin per LAPI entfernt."
+    Description="Verhindert Selbst-Ban bei wechselnder IP (typisch bei deutschen Heimanschlüssen). Eigene IP wird alle 15 Minuten in die Whitelist-Datei geschrieben (greift ab dem nächsten CrowdSec-Neustart); ein Ban auf die eigene IP wird bis dahin per LAPI entfernt. Standard: aus — braucht den Postoverflows-Pfad oben (Schreibzugriff auf CrowdSec-Konfiguration)."
     Type="Variable"
     Display="always"
     Required="false"
-    Mask="false">true</Config>
+    Mask="false">false</Config>
 
   <Config
     Name="Whitelist Datei-Pfad"
@@ -255,5 +256,16 @@
     Display="advanced"
     Required="false"
     Mask="false">false</Config>
+
+  <Config
+    Name="Vertraute Reverse-Proxys (TRUSTED_PROXIES)"
+    Target="TRUSTED_PROXIES"
+    Default=""
+    Mode=""
+    Description="IP oder Netz eures Reverse-Proxys (z. B. Nginx Proxy Manager, Zoraxy), kommagetrennt. Nur von diesen Adressen wird die Besucher-IP (X-Forwarded-For) übernommen — wichtig, damit die Login-Sperre die echte IP sieht. Leer lassen, wenn kein Proxy davor hängt."
+    Type="Variable"
+    Display="advanced"
+    Required="false"
+    Mask="false"></Config>
 
 </Container>
