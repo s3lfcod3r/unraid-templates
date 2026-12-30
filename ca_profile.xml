@@ -8,6 +8,7 @@ Unraid templates for self-hosted apps by s3lfcod3r.
 - **SelfAuthenticator** – self-hosted, zero-knowledge 2FA/TOTP vault, end-to-end encrypted.
 - **SelfArchiver** – rule-based IMAP e-mail archiver in a single container, with optional delete-after-archive.
 - **SelfMediaHub** – read-only analysis and overview layer for Emby, Jellyfin and Plex libraries.
+- **SelfRemote** – remote help on your own server: one file, one number, and only your own devices can connect.
 - **Zoraxy CrowdSec Bouncer** – Zoraxy reverse proxy with a CrowdSec bouncer plugin.
 
 Each app lives in its own GitHub repository; questions and bug reports go to that repository's issues (linked in every template). This repository only contains the Unraid templates. The license of this repository (MIT) covers the templates only, not the apps or container images.

@@ -12,6 +12,7 @@ Unraid-Vorlagen (Community Applications) für meine selbst gehosteten Apps.
 | SelfArchiver | [templates/selfarchiver.xml](templates/selfarchiver.xml) | [s3lfcod3r/selfarchiver](https://github.com/s3lfcod3r/selfarchiver) |
 | SelfMediaHub | [templates/selfmediahub.xml](templates/selfmediahub.xml) | [s3lfcod3r/selfmediahub](https://github.com/s3lfcod3r/selfmediahub) |
 | SelfFile | [templates/selffile.xml](templates/selffile.xml) | [s3lfcod3r/selffile](https://github.com/s3lfcod3r/selffile) |
+| SelfRemote | [templates/selfremote.xml](templates/selfremote.xml) | [s3lfcod3r/selfremote](https://github.com/s3lfcod3r/selfremote) |
 | Zoraxy CrowdSec Bouncer | [templates/zoraxy-crowdsec-bouncer.xml](templates/zoraxy-crowdsec-bouncer.xml) | [s3lfcod3r/zoraxy-crowdsec-bouncer](https://github.com/s3lfcod3r/zoraxy-crowdsec-bouncer) |
 
 **Support:** please open an issue in the app's own repository.

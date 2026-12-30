@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>SelfRemote</Name>
+  <Repository>ghcr.io/s3lfcod3r/selfremote:latest</Repository>
+  <Registry>https://github.com/s3lfcod3r/selfremote/pkgs/container/selfremote</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/s3lfcod3r/selfremote/issues</Support>
+  <Project>https://github.com/s3lfcod3r/selfremote</Project>
+  <Overview>Remote help on your own server: the person who needs help opens one file and reads out a number, and only your own devices can connect. The public port serves the programs, the web interface stays on your home network. The data folder has to belong to user 99:100. The programs for Windows and Android are not published ready-made yet, you put your own into the data folder.</Overview>
+  <Category>Network:Other Tools:</Category>
+  <WebUI>https://[IP]:[PORT:8081]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/s3lfcod3r/unraid-templates/main/templates/selfremote.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/s3lfcod3r/selfremote/main/icon.png</Icon>
+  <ExtraParams>--user 99:100 --restart=unless-stopped --memory=256m --pids-limit=100 --read-only --cap-drop=ALL --security-opt=no-new-privileges</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="Public port" Target="8080" Default="8097" Mode="tcp" Description="For the programs. The only port to put behind your reverse proxy" Type="Port" Display="always" Required="true" Mask="false">8097</Config>
+  <Config Name="Web interface (home network only)" Target="8081" Default="8098" Mode="tcp" Description="https. NEVER expose this port" Type="Port" Display="always" Required="true" Mask="false">8098</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/selfremote" Mode="rw" Description="Numbers, settings, encrypted key and programs" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/selfremote</Config>
+  <Config Name="Trusted reverse proxy" Target="TRUSTED_PROXIES" Default="" Mode="{3}" Description="IP of your reverse proxy (empty = home and Docker networks)" Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Web interface networks" Target="WEB_NETWORKS" Default="" Mode="{3}" Description="Networks that may open the web interface, e.g. 192.168.1.0/24 (empty = all private networks)" Type="Variable" Display="always" Required="false" Mask="false"></Config>
+</Container>
