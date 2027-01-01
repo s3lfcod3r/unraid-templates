@@ -9,7 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/s3lfcod3r/selfremote/issues</Support>
   <Project>https://github.com/s3lfcod3r/selfremote</Project>
-  <Overview>Remote help on your own server: the person who needs help opens one file and reads out a number, and only your own devices can connect. The public port serves the programs, the web interface stays on your home network. The data folder has to belong to user 99:100. The programs for Windows and Android are not published ready-made yet, you put your own into the data folder.</Overview>
+  <Overview>Remote help on your own server: the person who needs help opens one file and reads out a number, and only your own devices can connect. The public port serves the programs, the web interface stays on your home network. The data folder has to belong to user 99:100. The ready-made programs for Windows, Mac, Linux and Android are on the release page on GitHub, put them into the folder "programs" in the data folder.</Overview>
   <Category>Network:Other Tools:</Category>
   <WebUI>https://[IP]:[PORT:8081]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/s3lfcod3r/unraid-templates/main/templates/selfremote.xml</TemplateURL>
